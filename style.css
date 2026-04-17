@@ -1,0 +1,1208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Landing Page Styles */
+.landing-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(245, 87, 108, 0.4);
+}
+
+.btn-large {
+    display: inline-block;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 18px 50px;
+    border-radius: 30px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.btn-large:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(245, 87, 108, 0.5);
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: fadeInUp 0.8s ease;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    animation: fadeInUp 1s ease;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 60px 0;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    font-size: 32px;
+    color: #764ba2;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: #666;
+    font-size: 16px;
+}
+
+.features {
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.features h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card .icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #764ba2;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #666;
+}
+
+.testimonials {
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.testimonials h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card p {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.testimonial-card .user {
+    font-weight: bold;
+    color: #764ba2;
+}
+
+.cta {
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+}
+
+.cta h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-top: 40px;
+}
+
+/* Auth Pages */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.auth-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+    animation: fadeInUp 0.6s ease;
+}
+
+.auth-card .logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-card h2 {
+    text-align: center;
+    color: #764ba2;
+    margin-bottom: 10px;
+}
+
+.auth-card > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #764ba2;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.auth-footer p {
+    margin-bottom: 10px;
+}
+
+.auth-footer a {
+    color: #764ba2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.dashboard-container header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px 30px;
+}
+
+.dashboard-container header nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.dashboard-container header nav span {
+    color: #333;
+    font-weight: 500;
+}
+
+.dashboard-container header nav button {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dashboard-container header nav button:hover {
+    transform: translateY(-2px);
+}
+
+.balance-section {
+    margin: 40px 0;
+}
+
+.balance-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    animation: fadeInUp 0.6s ease;
+}
+
+.balance-card h2 {
+    color: #764ba2;
+    margin-bottom: 20px;
+}
+
+.balance-amount {
+    font-size: 64px;
+    font-weight: bold;
+    color: #f5576c;
+    margin-bottom: 15px;
+    animation: pulse 2s infinite;
+}
+
+.balance-card p {
+    color: #666;
+    font-size: 18px;
+}
+
+.actions-section {
+    margin: 40px 0;
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.action-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+}
+
+.action-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.action-card h3 {
+    color: #764ba2;
+    margin-bottom: 10px;
+}
+
+.action-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.btn-action {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.btn-action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-withdraw {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.cooldown-text {
+    font-size: 12px;
+    color: #999;
+    margin-top: 10px;
+}
+
+.share-section {
+    margin: 40px 0;
+}
+
+.share-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.share-card h3 {
+    color: #764ba2;
+    margin-bottom: 15px;
+}
+
+.share-card p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.share-link {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    word-break: break-all;
+    color: #764ba2;
+}
+
+/* Withdraw Page */
+.withdraw-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.withdraw-container header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px 30px;
+}
+
+.withdraw-container header nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.withdraw-container header nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.withdraw-container header nav button {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.withdraw-section {
+    margin: 40px 0;
+}
+
+.withdraw-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.withdraw-card h2 {
+    color: #764ba2;
+    margin-bottom: 15px;
+}
+
+.withdraw-card p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.withdraw-card strong {
+    color: #f5576c;
+    font-size: 24px;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    animation: scaleIn 0.3s ease;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #999;
+    transition: color 0.3s ease;
+}
+
+.close:hover {
+    color: #333;
+}
+
+.modal-content h2 {
+    color: #764ba2;
+    margin-bottom: 20px;
+}
+
+/* Spin Wheel */
+.wheel-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+#wheelCanvas {
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn-spin {
+    margin-top: 20px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-spin:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(245, 87, 108, 0.5);
+}
+
+.btn-spin:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#spinResult {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #764ba2;
+}
+
+/* Ad Placeholder */
+.ad-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    background: #f0f0f0;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #764ba2;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.loading-modal {
+    text-align: center;
+}
+
+.loading-modal h2 {
+    margin-top: 20px;
+}
+
+/* Prank Modal */
+.prank-modal {
+    text-align: center;
+    max-width: 450px;
+}
+
+.prank-emoji {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.prank-modal h2 {
+    color: #f5576c;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.prank-message {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.prank-sub {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.btn-secondary {
+    background: #666;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 10px;
+}
+
+.btn-secondary:hover {
+    background: #555;
+}
+
+/* Confetti Canvas */
+#confettiCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .landing-container,
+    .dashboard-container,
+    .withdraw-container {
+        padding: 15px;
+    }
+    
+    .stats,
+    .feature-grid,
+    .testimonial-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+    
+    .hero p {
+        font-size: 16px;
+    }
+    
+    .stat-card h3 {
+        font-size: 24px;
+    }
+    
+    .stat-card {
+        padding: 20px;
+    }
+    
+    .balance-amount {
+        font-size: 48px;
+    }
+    
+    .balance-card {
+        padding: 30px 20px;
+    }
+    
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .logo {
+        font-size: 24px;
+    }
+    
+    nav a {
+        margin: 5px;
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .dashboard-container header nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .dashboard-container header nav span {
+        font-size: 14px;
+    }
+    
+    .withdraw-container header nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .action-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+    
+    .action-card {
+        padding: 20px;
+    }
+    
+    .action-icon {
+        font-size: 36px;
+    }
+    
+    .action-card h3 {
+        font-size: 16px;
+    }
+    
+    .action-card p {
+        font-size: 13px;
+    }
+    
+    .btn-action {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+    
+    .feature-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+    
+    .feature-card {
+        padding: 20px;
+    }
+    
+    .feature-card .icon {
+        font-size: 36px;
+    }
+    
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .features h2,
+    .testimonials h2,
+    .cta h2 {
+        font-size: 28px;
+    }
+    
+    .btn-large {
+        padding: 15px 35px;
+        font-size: 18px;
+    }
+    
+    .modal-content {
+        padding: 30px 20px;
+        width: 95%;
+    }
+    
+    #wheelCanvas {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .btn-spin {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+    
+    .prank-emoji {
+        font-size: 60px;
+    }
+    
+    .prank-modal h2 {
+        font-size: 28px;
+    }
+    
+    .prank-message {
+        font-size: 16px;
+    }
+    
+    .auth-card {
+        padding: 30px 20px;
+    }
+    
+    .withdraw-card {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .landing-container,
+    .dashboard-container,
+    .withdraw-container {
+        padding: 10px;
+    }
+    
+    .hero {
+        padding: 40px 10px;
+    }
+    
+    .hero h1 {
+        font-size: 26px;
+    }
+    
+    .hero p {
+        font-size: 14px;
+    }
+    
+    .btn-large {
+        padding: 12px 25px;
+        font-size: 16px;
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .stat-card {
+        padding: 20px;
+    }
+    
+    .stat-card h3 {
+        font-size: 28px;
+    }
+    
+    .features,
+    .testimonials,
+    .cta {
+        padding: 40px 10px;
+    }
+    
+    .features h2,
+    .testimonials h2,
+    .cta h2 {
+        font-size: 24px;
+    }
+    
+    .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .feature-card {
+        padding: 20px;
+    }
+    
+    .testimonial-card {
+        padding: 20px;
+    }
+    
+    .cta p {
+        font-size: 16px;
+    }
+    
+    header {
+        padding: 10px;
+        border-radius: 10px;
+    }
+    
+    .logo {
+        font-size: 20px;
+    }
+    
+    nav a {
+        margin: 3px;
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+    
+    .btn-primary {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .auth-card {
+        padding: 25px 15px;
+        max-width: 100%;
+    }
+    
+    .auth-card .logo {
+        font-size: 24px;
+    }
+    
+    .auth-card h2 {
+        font-size: 24px;
+    }
+    
+    .form-group input {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+    
+    .balance-amount {
+        font-size: 36px;
+    }
+    
+    .balance-card {
+        padding: 25px 15px;
+    }
+    
+    .balance-card h2 {
+        font-size: 20px;
+    }
+    
+    .balance-card p {
+        font-size: 14px;
+    }
+    
+    .action-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    
+    .action-card {
+        padding: 15px;
+    }
+    
+    .action-icon {
+        font-size: 32px;
+    }
+    
+    .action-card h3 {
+        font-size: 14px;
+    }
+    
+    .action-card p {
+        font-size: 12px;
+    }
+    
+    .btn-action {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+    
+    .share-card {
+        padding: 20px 15px;
+    }
+    
+    .share-card h3 {
+        font-size: 18px;
+    }
+    
+    .share-card p {
+        font-size: 14px;
+    }
+    
+    .share-link {
+        font-size: 12px;
+        padding: 10px;
+    }
+    
+    .withdraw-container header {
+        padding: 10px 15px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .withdraw-card {
+        padding: 25px 15px;
+    }
+    
+    .withdraw-card h2 {
+        font-size: 20px;
+    }
+    
+    .withdraw-card p {
+        font-size: 14px;
+    }
+    
+    .withdraw-card strong {
+        font-size: 20px;
+    }
+    
+    .modal-content {
+        padding: 25px 15px;
+        width: 95%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+    
+    .modal-content h2 {
+        font-size: 20px;
+    }
+    
+    #wheelCanvas {
+        width: 220px;
+        height: 220px;
+    }
+    
+    .btn-spin {
+        padding: 10px 25px;
+        font-size: 14px;
+        width: 100%;
+        max-width: 200px;
+    }
+    
+    #spinResult {
+        font-size: 16px;
+    }
+    
+    .ad-placeholder {
+        padding: 40px 15px;
+    }
+    
+    .prank-modal {
+        max-width: 95%;
+    }
+    
+    .prank-emoji {
+        font-size: 50px;
+    }
+    
+    .prank-modal h2 {
+        font-size: 24px;
+    }
+    
+    .prank-message {
+        font-size: 16px;
+    }
+    
+    .prank-sub {
+        font-size: 14px;
+    }
+    
+    .btn-secondary {
+        padding: 10px 20px;
+        font-size: 14px;
+        margin-left: 5px;
+        margin-top: 10px;
+    }
+    
+    .close {
+        font-size: 24px;
+        top: 10px;
+        right: 15px;
+    }
+}
+
+@media (max-width: 320px) {
+    .hero h1 {
+        font-size: 22px;
+    }
+    
+    .hero p {
+        font-size: 13px;
+    }
+    
+    .stat-card h3 {
+        font-size: 24px;
+    }
+    
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .balance-amount {
+        font-size: 32px;
+    }
+    
+    #wheelCanvas {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .btn-large,
+    .btn-primary,
+    .btn-action,
+    .btn-spin {
+        width: 100%;
+    }
+    
+    nav a {
+        display: block;
+        margin: 5px 0;
+        text-align: center;
+    }
+}

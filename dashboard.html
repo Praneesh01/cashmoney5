@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CashEarn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <div class="logo">💰 CashEarn</div>
+            <nav>
+                <span id="userName">Welcome!</span>
+                <button id="logoutBtn">Logout</button>
+            </nav>
+        </header>
+
+        <main>
+            <section class="balance-section">
+                <div class="balance-card">
+                    <h2>Your Balance</h2>
+                    <div class="balance-amount">₹<span id="balance">500</span></div>
+                    <p>Keep earning to increase your balance!</p>
+                </div>
+            </section>
+
+            <section class="actions-section">
+                <div class="action-grid">
+                    <div class="action-card" id="spinWheelCard">
+                        <div class="action-icon">🎡</div>
+                        <h3>Spin Wheel</h3>
+                        <p>Win up to ₹50</p>
+                        <button class="btn-action" id="spinBtn">Spin Now</button>
+                        <p class="cooldown-text" id="spinCooldown"></p>
+                    </div>
+
+                    <div class="action-card">
+                        <div class="action-icon">📺</div>
+                        <h3>Watch Ads</h3>
+                        <p>Earn ₹15 per video</p>
+                        <button class="btn-action" id="watchAdBtn">Watch & Earn</button>
+                    </div>
+
+                    <div class="action-card">
+                        <div class="action-icon">👥</div>
+                        <h3>Refer Friend</h3>
+                        <p>Earn ₹50 per referral</p>
+                        <button class="btn-action" id="referBtn">Refer Now</button>
+                    </div>
+
+                    <div class="action-card">
+                        <div class="action-icon">💸</div>
+                        <h3>Withdraw</h3>
+                        <p>Get paid instantly</p>
+                        <button class="btn-action btn-withdraw" id="withdrawBtn">Withdraw</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Spin Wheel Modal -->
+    <div class="modal" id="spinModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Spin the Wheel!</h2>
+            <div class="wheel-container">
+                <canvas id="wheelCanvas" width="300" height="300"></canvas>
+                <button class="btn-spin" id="spinWheelBtn">SPIN</button>
+            </div>
+            <p id="spinResult"></p>
+        </div>
+    </div>
+
+    <!-- Watch Ad Modal -->
+    <div class="modal" id="adModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Watch Advertisement</h2>
+            <div class="ad-placeholder">
+                <div class="loading-spinner"></div>
+                <p>Playing ad...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Refer Modal -->
+    <div class="modal" id="referModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Refer a Friend</h2>
+            <p>Your referral code: <strong id="referralCodeDisplay"></strong></p>
+            <p>Share this code with your friends and earn ₹50 when they sign up!</p>
+            <button class="btn-primary" id="copyReferralBtn">Copy Code</button>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
